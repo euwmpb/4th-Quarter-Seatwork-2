@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Classmates Introduction</title>
+</head>
+<body>
+
+    <h1>Classmates Introduction</h1>
+    <div id="output"></div>
+
+    <script>
+        class Classmate {
+            constructor(name, section, favorite_subject) {
+                this.name = name;
+                this.section = section;
+                this.favorite_subject = favorite_subject;
+            }
+
+            introduce() {
+                return "Hi! My name is " + this.name +
+                       ". I am from section " + this.section +
+                       ", and my favorite subject is " + this.favorite_subject + ".";
+            }
+        }
+
+        let c1 = new Classmate("Euwen", "10-Emerald", "Science");
+        let c2 = new Classmate("Nithan", "10-Emerald", "English");
+        let c3 = new Classmate("Paul", "10-Ruby", "Math");
+        let c4 = new Classmate("Mason", "10-Sapphire", "SS");
+        let c5 = new Classmate("Arryn", "10-Diamond", "PE");
+
+        let classmates = [c1, c2, c3, c4, c5];
+
+        let outputDiv = document.getElementById("output");
+
+        for (let i = 0; i < classmates.length; i++) {
+            let p = document.createElement("p");
+            p.textContent = classmates[i].introduce();
+            outputDiv.appendChild(p);
+        }
+    </script>
+
+</body>
+</html>
